@@ -1,0 +1,4 @@
+{
+  "_readme": "Optional carrier prefixes. Format: { \"<calling code>\": { \"<national number prefix>\": \"Carrier name\" } }. Longest prefix wins. Left empty on purpose: carrier data changes with number portability, so add only data you trust, or the API returns carrier: null.",
+  "91": {}
+}

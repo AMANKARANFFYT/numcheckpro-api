@@ -1,0 +1,15 @@
+{
+  "name": "numcheck-api",
+  "version": "1.0.0",
+  "description": "Phone number validation API with Free and Pro plans",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "genkey": "node scripts/genkey.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "libphonenumber-js": "^1.10.60"
+  }
+}
